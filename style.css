@@ -1,0 +1,81 @@
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Segoe UI',sans-serif;
+  background:#0a0a0f;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* GRID */
+.bg-grid{
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  background-image:
+    linear-gradient(rgba(139,128,255,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139,128,255,0.06) 1px, transparent 1px);
+  background-size:60px 60px;
+  mask-image: radial-gradient(circle, black 30%, transparent 90%);
+}
+
+/* ORBS */
+.orb{
+  position:fixed;
+  border-radius:50%;
+  filter:blur(100px);
+  opacity:0.15;
+}
+.orb1{width:500px;height:500px;background:#8b80ff;top:-150px;right:-150px;}
+.orb2{width:400px;height:400px;background:#5ee8b0;bottom:-150px;left:-150px;}
+
+/* NAV */
+nav{
+  position:fixed;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  padding:15px;
+  background:rgba(0,0,0,0.4);
+}
+nav a{margin:0 10px;color:#aaa;text-decoration:none}
+nav a:hover{color:#8b80ff}
+
+/* SECTION */
+section{padding:100px 20px;text-align:center}
+
+/* HERO */
+.hero h1{font-size:50px}
+.hero span{
+  background:linear-gradient(90deg,#8b80ff,#5ee8b0);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* CARD */
+.card{
+  background:rgba(255,255,255,0.05);
+  padding:20px;
+  margin:20px auto;
+  border-radius:15px;
+  max-width:500px;
+}
+
+/* CURSOR */
+.cursor{
+  width:15px;height:15px;
+  background:#8b80ff;
+  border-radius:50%;
+  position:fixed;
+  pointer-events:none;
+}
+
+/* LIGHT MODE */
+.light{
+  background:white;
+  color:black;
+}
+
+/* ANIMATION */
+.fade{opacity:0;transform:translateY(40px);transition:0.7s}
+.fade.show{opacity:1;transform:translateY(0)}
